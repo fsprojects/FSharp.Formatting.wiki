@@ -2,6 +2,7 @@ If you want to upgrade the [template](https://github.com/fsprojects/ProjectScaff
 
 The minimum thing you need to do is change the following:
 
+- Add `open FSharp.Formatting.Razor` in order to continue using Razor templates (since v2 uses them)
 - `Literate` to `RazorLiterate`
 - `MetadataFormat` to `RazorMetadataFormat`
 
