@@ -1,0 +1,8 @@
+If you want to upgrade the [template](https://github.com/fsprojects/ProjectScaffold/blob/master/docsrc/tools/generate.template) that turns into `generate.fsx`
+
+The minimum thing you need to do is change the following:
+
+- `Literate` to `RazorLiterate`
+- `MetadataFormat` to `RazorMetadataFormat`
+
+If you have customized the generation, you might note that many of the DU types have additional parameters and are more type safe.
